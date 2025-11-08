@@ -1,0 +1,283 @@
+/* RESET DAN FONT */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif; /* Ganti dengan font yang sesuai jika diperlukan */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* UTILITAS */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* WARNA (Perkiraan dari gambar) */
+:root {
+    --primary-color: #007bff; /* Biru terang untuk tombol dan highlight */
+    --secondary-color: #2c3e50; /* Biru gelap untuk teks/footer */
+    --cta-bg: #f5f8fb; /* Latar belakang CTA */
+    --card-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* GLOBAL STYLING */
+h1, h2, h3 {
+    font-weight: 700;
+    color: var(--secondary-color);
+}
+
+h1 { font-size: 2.8rem; line-height: 1.1; }
+h2 { font-size: 2rem; margin-bottom: 10px; }
+h3 { font-size: 1.25rem; margin-bottom: 10px; }
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.3s;
+    border: none;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--secondary-color);
+    padding: 12px 25px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.3s;
+}
+
+/* 1. NAVIGATION BAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: var(--secondary-color);
+}
+
+.logo-img {
+    width: 25px; /* Sesuaikan ukuran logo */
+    height: 25px;
+    margin-right: 5px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #6c757d;
+    margin-left: 25px;
+    font-weight: 500;
+}
+
+.nav-links .btn-sign-in {
+    margin-right: 0;
+    color: var(--secondary-color);
+    padding: 8px 15px;
+    border: none;
+}
+
+/* 2. HERO SECTION */
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 40px;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.hero-content {
+    max-width: 50%;
+}
+
+.hero-content h1 {
+    margin-bottom: 20px;
+}
+
+.hero-content .highlight {
+    color: var(--primary-color);
+}
+
+.hero-content p {
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+    color: #5a6268;
+}
+
+.hero-actions a:first-child {
+    margin-right: 15px;
+}
+
+.hero-illustration {
+    max-width: 50%;
+    text-align: right;
+}
+
+.hero-illustration img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* 3. FEATURE CARDS SECTION */
+.features-section {
+    text-align: center;
+    padding: 80px 40px;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.features-section .subtitle {
+    margin-bottom: 50px;
+    color: #5a6268;
+}
+
+.cards-container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.feature-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: var(--card-shadow);
+    flex-basis: 30%;
+    text-align: left;
+}
+
+.icon-box {
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.icon-box img {
+    width: 24px; /* Ukuran icon */
+    height: 24px;
+}
+
+.icon-box.blue { background-color: #e0f0ff; }
+.icon-box.green { background-color: #e6fff0; }
+.icon-box.red { background-color: #ffe8e8; }
+
+/* 4. CALL TO ACTION (CTA) SECTION */
+.cta-section {
+    background-color: var(--cta-bg);
+    padding: 60px 40px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.cta-content {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.cta-icon-rocket {
+    width: 30px;
+    height: 30px;
+    margin: 0 auto 15px;
+}
+
+.cta-icon-rocket img {
+    width: 100%;
+    height: auto;
+}
+
+.cta-section p {
+    margin-bottom: 25px;
+    color: #5a6268;
+}
+
+/* 5. FOOTER */
+.footer {
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 50px 40px 10px;
+}
+
+.footer-main {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #4a5967;
+}
+
+.footer-brand {
+    max-width: 300px;
+}
+
+.footer-brand .logo {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.footer-brand p {
+    font-size: 0.9rem;
+    color: #aebfd0;
+    margin-bottom: 10px;
+}
+
+.footer-brand .contact {
+    display: flex;
+    align-items: center;
+}
+
+.footer-brand .icon {
+    margin-right: 10px;
+    font-size: 1.1rem;
+}
+
+.footer-links {
+    display: flex;
+    gap: 80px;
+}
+
+.link-group h4 {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+.link-group a {
+    display: block;
+    text-decoration: none;
+    color: #aebfd0;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+    transition: color 0.2s;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 0.8rem;
+    color: #aebfd0;
+}
